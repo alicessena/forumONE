@@ -4,6 +4,10 @@ Bem-vindo ao **ForumHub**, o seu  desafio de Back End! Este projeto visa replica
 
 ---
 
+## 🏅 Badge de Conclusão do desafio
+
+<a href=""><img src="./img/Badge-Spring.png" width="100px"></a>
+
 ## 📚 Sobre o Projeto
 
 Um fórum é um espaço vital para a troca de conhecimento e a colaboração. Na Alura, por exemplo, é onde alunos e professores interagem para tirar dúvidas e aprofundar o aprendizado. O ForumHub explora como toda essa informação é armazenada e gerenciada nos bastidores: como tópicos se relacionam com respostas, e como usuários interagem com o conteúdo.
